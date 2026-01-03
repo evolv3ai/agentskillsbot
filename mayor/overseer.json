@@ -1,0 +1,8 @@
+{
+  "type": "overseer",
+  "version": 1,
+  "name": "evolv3ai",
+  "email": "hello@evolv3.ai",
+  "username": "hello",
+  "source": "git-config"
+}
